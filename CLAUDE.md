@@ -85,6 +85,8 @@
 | plant_care_app | ケータイで使う植物管理アプリ（PWA。成長記録・水やり肥料・置き場所・LUX・空気循環。端末内保存） |
 | line_stamp | LINEスタンプ（ツンデレ アロカシア・8個）。Pillowで描画して透過PNGを書き出す |
 | plant_lease | 観葉植物リース事業の計画（料金ルール・お客さん向け案内HTML・契約書の下書き。計画段階） |
+| dream_house_plan | 非公開の資料（`.gitignore`で除外） |
+| sales_outreach | 非公開の資料（`.gitignore`で除外） |
 | （フォルダ名） | （内容を記入） |
 
 <!--

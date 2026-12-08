@@ -26,6 +26,21 @@ desktop.ini
 # 部署（サブエージェント）の定義・権限設定はPC内のみで管理（Publicリポジトリに載せない）
 .claude/
 
+# 非公開の資料（このPublicリポジトリには含めない）
+dream_house_plan/
+sales_outreach/
+line_stamp/
+
+# 訓練の報告書などの内部記録（非公開）
+/bcp_training_report_*
+/evacuation_drill_report_*
+
+# PC内だけに置くチラシ・画像（発根MAPは三重県版の最終版のみ公開）
+flyer_recruitment/archive/hatsukon_map*
+flyer_recruitment/images/hatsukon_map.png
+flyer_recruitment/images/hatsukon_map.pdf
+flyer_recruitment/plant_sale.pdf
+
 # 管理システムは非公開の別リポジトリで管理する（このPublicリポジトリには含めない）
 management_system/
 *.db
