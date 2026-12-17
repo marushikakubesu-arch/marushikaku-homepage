@@ -1092,6 +1092,64 @@ ul, ol {
   text-align: right;
 }
 
+/* 前後の記事へのリンク（ワンタップで次の記事へ） */
+.blog-post-nav {
+  display: flex;
+  gap: 12px;
+  margin: 2em 0 0.5em;
+}
+
+.blog-post-nav-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: calc(50% - 6px);
+  min-height: 44px;
+  padding: 14px 18px;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+  border-radius: 16px;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.blog-post-nav-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(123, 160, 91, 0.2);
+}
+
+.blog-post-nav-next {
+  margin-left: auto;
+  text-align: right;
+}
+
+.blog-post-nav-label {
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.blog-post-nav-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 560px) {
+  .blog-post-nav {
+    flex-direction: column;
+  }
+
+  .blog-post-nav-link {
+    width: 100%;
+  }
+}
+
 /* FAQ */
 .faq-list {
   margin-top: 2em;
